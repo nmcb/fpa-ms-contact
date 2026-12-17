@@ -10,7 +10,7 @@ object Dependencies:
   val DoobieVersion        = "1.0.0-RC14"
   val CirceVersion         = "0.14.17"
   val PureConfigVersion    = "0.17.12"
-  val LogbackVersion       = "1.6.8"
+  val LogbackVersion       = "1.6.9"
 
   /** Test dependencies */
   val ScalaTestVersion     = "3.2.20"
